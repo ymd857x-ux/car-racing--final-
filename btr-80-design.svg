@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 700" width="840" height="1400">
+<defs>
+ <linearGradient id="armor" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d3ddcf"/><stop offset=".18" stop-color="#88a294"/><stop offset=".45" stop-color="#527a75"/><stop offset=".78" stop-color="#34545b"/><stop offset="1" stop-color="#172b34"/></linearGradient>
+ <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#111a20"/><stop offset=".35" stop-color="#344147"/><stop offset=".52" stop-color="#10181d"/><stop offset=".8" stop-color="#26343a"/><stop offset="1" stop-color="#090e12"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9ffff"/><stop offset=".25" stop-color="#76d3d9"/><stop offset=".7" stop-color="#286177"/><stop offset="1" stop-color="#102a38"/></linearGradient>
+ <linearGradient id="hub" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d5dfd3"/><stop offset=".25" stop-color="#7a8b89"/><stop offset=".62" stop-color="#35464b"/><stop offset="1" stop-color="#172127"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-20%" width="160%" height="150%"><feGaussianBlur stdDeviation="10"/></filter>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <g id="wheel">
+   <ellipse cx="0" cy="5" rx="48" ry="37" fill="#000" opacity=".48" filter="url(#shadow)"/>
+   <path d="M-46-25 Q-44-34-34-35 L34-35 Q44-34 46-25 L46 25 Q44 34 34 35 L-34 35 Q-44 34-46 25Z" fill="url(#side)" stroke="#a9b6b0" stroke-width="4"/>
+   <path d="M-39-28h12v56h-12zm66 0h12v56H27z" fill="#080d11" opacity=".85"/>
+   <path d="M-40-26l13 6m-13 4 13 6m-13 4 13 6m-13 4 13 6m-13 4 13 6M27-20l13-6M27-6l13-6m-13 20 13-6m-13 20 13-6" stroke="#879594" stroke-width="4" stroke-linecap="round"/>
+   <path d="M-28-22 Q-25-28-18-28 H18 Q25-28 28-22 V22 Q25 28 18 28 H-18 Q-25 28-28 22Z" fill="url(#hub)" stroke="#c8d2c9" stroke-width="3"/>
+   <path d="M-19-15H19M-19 15H19M0-23V23" stroke="#35464c" stroke-width="4" opacity=".9"/>
+   <circle r="10" fill="#315a60" stroke="#b8c7bd" stroke-width="3"/><circle r="3.5" fill="#56f4ec"/>
+ </g>
+</defs>
+<rect width="420" height="700" rx="34" fill="#09131b"/>
+<ellipse cx="210" cy="366" rx="150" ry="294" fill="#000" opacity=".7" filter="url(#shadow)"/>
+<!-- eight chunky wheels -->
+<g transform="translate(78 128)"><use href="#wheel"/></g><g transform="translate(342 128)"><use href="#wheel"/></g>
+<g transform="translate(78 282)"><use href="#wheel"/></g><g transform="translate(342 282)"><use href="#wheel"/></g>
+<g transform="translate(78 436)"><use href="#wheel"/></g><g transform="translate(342 436)"><use href="#wheel"/></g>
+<g transform="translate(78 590)"><use href="#wheel"/></g><g transform="translate(342 590)"><use href="#wheel"/></g>
+<!-- deep lower hull -->
+<path d="M160 645 139 186 158 102 180 57 240 57 262 102 281 186 260 645 238 670 182 670Z" fill="#070d12" stroke="#020609" stroke-width="9"/>
+<path d="M161 634 143 187 161 106 181 65 239 65 259 106 277 187 259 634 238 657 182 657Z" fill="url(#armor)" stroke="#d1dbcf" stroke-width="6"/>
+<!-- faceted outer fenders -->
+<path d="m151 184 18-74 18-24-5 102-7 360-17 75-9-9z" fill="#172c34" stroke="#81958d" stroke-width="4"/>
+<path d="m269 184-18-74-18-24 5 102 7 360 17 75 9-9z" fill="#172c34" stroke="#81958d" stroke-width="4"/>
+<!-- windshield -->
+<path d="m173 113 13-36h41l13 36-9 63h-49z" fill="url(#glass)" stroke="#edffff" stroke-width="5"/>
+<path d="M210 81v89m-30-57 26 36m34-36-26 36" stroke="#eaffff" stroke-width="4" opacity=".8"/>
+<!-- roof deck bevel -->
+<path d="m171 190 15-47h48l15 47-11 321h-56z" fill="#47706d" stroke="#b5c7ba" stroke-width="5"/>
+<path d="m179 206 11-39h40l11 39-8 276h-46z" fill="url(#armor)" stroke="#76958a" stroke-width="4"/>
+<!-- access hatches -->
+<path d="M185 240 195 220h30l10 20v43l-10 12h-30l-10-12z" fill="#203d44" stroke="#c1d0c4" stroke-width="4"/>
+<path d="M193 245h34v32h-34z" fill="#78948a" stroke="#314d51" stroke-width="4"/>
+<path d="M188 333h17v53h-17zm27 0h17v53h-17z" fill="#1c3037" stroke="#91aaa0" stroke-width="4"/>
+<path d="M190 340h13m-13 12h13m14-12h13m-13 12h13" stroke="#c0d1c3" stroke-width="3"/>
+<!-- angular compact turret -->
+<ellipse cx="210" cy="432" rx="70" ry="66" fill="#0a151b" opacity=".8"/>
+<path d="m161 423 14-39 30-18 30 18 14 39-14 42h-60z" fill="url(#armor)" stroke="#c7d4c8" stroke-width="5"/>
+<path d="M202 382h16v-76h-16z" fill="#1b3038" stroke="#9fb6aa" stroke-width="4"/>
+<path d="M205 310h10v58h-10z" fill="#526f70"/>
+<circle cx="210" cy="426" r="21" fill="#263f47" stroke="#56f4ec" stroke-width="5" filter="url(#glow)"/>
+<circle cx="210" cy="426" r="8" fill="#b5c9bc"/>
+<!-- lamps, service seams, rear bumper -->
+<circle cx="164" cy="106" r="9" fill="#eaffff" stroke="#56f4ec" stroke-width="5" filter="url(#glow)"/><circle cx="256" cy="106" r="9" fill="#eaffff" stroke="#56f4ec" stroke-width="5" filter="url(#glow)"/>
+<path d="M163 550h22m50 0h22M164 567h18m54 0h18" stroke="#203940" stroke-width="6"/>
+<path d="M174 613h22m28 0h22" stroke="#ff5965" stroke-width="10" stroke-linecap="round"/>
+<path d="m165 631 20 18h50l20-18" fill="#1b3038" stroke="#b0c3b7" stroke-width="5"/>
+<path d="M176 95 190 57h40l14 38" fill="none" stroke="#56f4ec" stroke-width="5" filter="url(#glow)"/>
+<text x="210" y="690" text-anchor="middle" fill="#9fbab8" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">BTR-80 • TOP VIEW DESIGN</text>
+</svg>
